@@ -1129,6 +1129,7 @@ MaStRId,MaStRNummer,status,registrierungMaStR,inbetriebnahme,inbetriebnahmeGepla
 11943560,SEE908838702403,In Betrieb,2026-09-02,2026-09-02,,,,,85591,Vaterstetten,,,,,false,Lithium,10.2,10.0,10.2,Teileinspeisung (einschließlich Eigenverbrauch),none
 12241337,SEE965268299637,In Betrieb,2026-09-21,2026-09-02,,,,,85591,Vaterstetten,,,,,true,Lithium,9.0,9.0,8.7,Teileinspeisung (einschließlich Eigenverbrauch),none
 12228627,SEE905676025282,In Betrieb,2026-09-18,2026-09-03,,,,,85591,Vaterstetten,,,,,false,Lithium,5.5,5.5,5.0,Teileinspeisung (einschließlich Eigenverbrauch),none
+12689923,SEE918938238481,In Betrieb,2026-12-03,2026-09-04,,,,,85598,Baldham,,,,,false,Sonstige,20.0,20.0,13.95,Teileinspeisung (einschließlich Eigenverbrauch),none
 12217695,SEE940502047939,In Betrieb,2026-09-16,2026-09-07,,,,,85598,Baldham,,,,,true,Lithium,6.22,6.0,9.47,Teileinspeisung (einschließlich Eigenverbrauch),none
 12521439,SEE958019010483,In Betrieb,2026-11-07,2026-09-07,,,,,85598,Baldham,,,,,false,Lithium,7.0,7.0,11.04,Teileinspeisung (einschließlich Eigenverbrauch),none
 12275796,SEE954912188717,In Betrieb,2026-09-27,2026-09-08,,,,,85598,Baldham,,,,,true,Lithium,9.01,9.01,13.8,Teileinspeisung (einschließlich Eigenverbrauch),none
@@ -1202,12 +1203,15 @@ MaStRId,MaStRNummer,status,registrierungMaStR,inbetriebnahme,inbetriebnahmeGepla
 12658715,SEE913813715606,In Betrieb,2026-11-29,2026-11-27,,,,,85598,Baldham,,,,,false,Lithium,13.0,13.0,12.63,Teileinspeisung (einschließlich Eigenverbrauch),none
 12661905,SEE908844693795,In Betrieb,2026-11-30,2026-11-27,,,,,85591,Vaterstetten,,,,,false,Lithium,8.64,8.64,15.6,Teileinspeisung (einschließlich Eigenverbrauch),none
 12658306,SEE963656517585,In Betrieb,2026-11-29,2026-11-29,,,,,85591,Vaterstetten,,,,,false,Lithium,0.8,0.8,5.4,Teileinspeisung (einschließlich Eigenverbrauch),none
+12690708,SEE952812471434,In Betrieb,2026-12-03,2026-11-30,,,,,85598,Baldham,,,,,false,Lithium,6.0,6.0,11.8,Teileinspeisung (einschließlich Eigenverbrauch),none
 12670870,SEE922635989119,In Betrieb,2026-12-01,2026-12-01,,,,,85598,Baldham,,,,,false,Lithium,7.0,7.0,9.3,Teileinspeisung (einschließlich Eigenverbrauch),none
+12690148,SEE944972044597,In Betrieb,2026-12-03,2026-12-01,,,,,85598,Baldham,,,,,false,Lithium,20.0,20.0,18.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 4503878,SEE947397967991,In Planung,2021-05-31,,2021-09-30,,,,85646,Neufarn,,,,,false,Lithium,10.2,10.2,11.04,Teileinspeisung (einschließlich Eigenverbrauch),none
 5529956,SEE957292841609,In Planung,2022-12-08,,2022-12-15,,,,85591,Vaterstetten,,,,,false,Lithium,4.6,4.6,4.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 7682917,SEE945941755711,In Planung,2024-03-04,,2024-08-01,,,,85598,Baldham,,,,,false,Sonstige,5.76,1.6,5.76,Teileinspeisung (einschließlich Eigenverbrauch),none
 12565104,SEE975234641056,In Planung,2026-11-13,,2026-11-16,,,,85591,Vaterstetten,,,,,false,Lithium,2.11,0.8,2.11,Teileinspeisung (einschließlich Eigenverbrauch),none
 12585807,SEE920966014128,In Planung,2026-11-17,,2026-12-01,,,,85591,Vaterstetten,,,,,false,Lithium,12.0,10.0,16.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 12657879,SEE958370361750,In Planung,2026-11-29,,2026-12-01,,,,85598,Baldham,,,,,false,Lithium,10.0,10.0,9.3,Teileinspeisung (einschließlich Eigenverbrauch),none
+12688531,SEE984399552961,In Planung,2026-12-03,,2026-12-16,,,,85591,Vaterstetten,,,,,false,Lithium,20.0,20.0,18.6,Teileinspeisung (einschließlich Eigenverbrauch),none
 12151170,SEE959097753064,In Planung,2026-09-04,,2026-12-31,,BESS_PAR_Posthalterring 15_188kWh_MS,Hans Segmüller Polstermöbelfabrik GmbH & Co. KG,85599,Parsdorf,Posthalterring,15,48.145067,11.780705,false,Lithium,90.0,90.0,188.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 12151310,SEE919820190344,In Planung,2026-09-04,,2026-12-31,,BESS_PAR_Posthalterring 15_396kWh_NS,Hans Segmüller Polstermöbelfabrik GmbH & Co. KG,85599,Parsdorf,Posthalterring,15,48.145067,11.780705,false,Lithium,90.0,90.0,396.0,Teileinspeisung (einschließlich Eigenverbrauch),none
