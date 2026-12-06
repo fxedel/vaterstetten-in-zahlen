@@ -68,7 +68,7 @@ mastr <- read_delim(
     anlagenGroesse = cut(
       bruttoleistung_kW,
       breaks = c(0, 10, 100, Inf),
-      labels = c("Kleine Anlagen (<10kW)", "Mittlere Anlagen (10-100kW)", "Große Anlagen (≥100kW)"), 
+      labels = c("Kleine Anlagen (<10kW)", "Mittlere Anlagen (10–100kW)", "Große Anlagen (≥100kW)"), 
       include.lowest = TRUE
     )
   ) %>%
@@ -332,9 +332,9 @@ ui <- memoise(omit_args = "request", function(request, id) {
             filter(!is.na(modulleistung)) %>%
             filter(modulleistung < 1) %>% # more than 1 kWp per module is very unlikely 
             summarise(
-              modulleistungP25 = quantile(modulleistung, .20),
+              modulleistungP25 = quantile(modulleistung, .25),
               modulleistungMed = median(modulleistung),
-              modulleistungP75 = quantile(modulleistung, .80),
+              modulleistungP75 = quantile(modulleistung, .75),
             )
 
           plot_ly(data, x = ~year, yhoverformat = ",.1f", height = 350) %>%
@@ -349,7 +349,7 @@ ui <- memoise(omit_args = "request", function(request, id) {
             plotly_build() %>%
             identity()
           },
-        p(HTML("Die Linie entspricht dem Median („mittlere“ Modulleistung), der farbige Bereich dem 25%- bis 75%-Perzentil, also der mittleren Hälfte aller Anlagen.")),
+        p(HTML("Die Linie zeigt für jedes Inbetriebnahmejahr die mittlere Modulleistung (Median). Sortiert man alle Anlagen nach ihrer Modulleistung, dann ist der Median genau der Wert in der Mitte. Der farbige Bereich umfasst zusätzlich die 25% der Anlagen darüber und die 25% der Anlagen darunter (25- und 75-Perzentil), also die mittleren 50% aller Anlagen.")),
       ),
       box(
         title = "Stecker-Solaranlagen („Balkonkraftwerke“)",
