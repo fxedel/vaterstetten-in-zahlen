@@ -1,3 +1,5 @@
+utils <- loadModule("R/utils.R")
+
 stimmbezirke <- st_read("data/wahlen/kommunalwahl2020/stimmbezirke.geojson", quiet = TRUE) %>%
   transmute(
     stimmbezirk = name,
@@ -364,7 +366,7 @@ server <- function(id) {
           zoom = 13,
           center = list(lng = 11.798, lat = 48.12)
         )) %>%
-          addProviderTiles(providers$Esri.WorldGrayCanvas) %>%
+          utils$cartoPositronTiles() %>%
           printParteistimmenMap() %>%
           isolate() # updates will be done by leafletProxy, no need to re-render whole map
       })
@@ -413,7 +415,7 @@ server <- function(id) {
           zoom = 13,
           center = list(lng = 11.798, lat = 48.12)
         )) %>%
-          addProviderTiles(providers$Esri.WorldGrayCanvas) %>%
+          utils$cartoPositronTiles() %>%
           printPersonenstimmenMap() %>%
           isolate() # updates will be done by leafletProxy, no need to re-render whole map
       })
