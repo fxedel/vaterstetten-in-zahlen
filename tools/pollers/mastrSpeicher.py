@@ -86,6 +86,11 @@ class MastrSpeicherPoller(MastrGenericPoller):
         print(f"> Ignored entity due to NutzbareSpeicherkapazitaet = {x['NutzbareSpeicherkapazitaet']} >= 300: Name '{x['EinheitName']}' ({self.einheit_url(x['Id'])})")
         return False
 
+    inbetriebnahme = self.parse_date(x['InbetriebnahmeDatum'])
+    if inbetriebnahme is not None and inbetriebnahme < '2000-01-01':
+      print(f"> Ignored entity due to inbetriebnahme = '{inbetriebnahme}' < '2000-01-01': Name '{x['EinheitName']}' ({self.einheit_url(x['Id'])})")
+      return False
+
     return True
 
   def map_row(self, x: dict) -> dict:
@@ -111,5 +116,4 @@ class MastrSpeicherPoller(MastrGenericPoller):
       'nettonennleistung_kW': x['Nettonennleistung'],
       'kapazitaet_kWh': x['NutzbareSpeicherkapazitaet'],
       'einspeisung': x['VollTeilEinspeisungBezeichnung'],
-      'istNotstromaggregat': str(x['IsEinheitNotstromaggregat']).lower(),
     }
