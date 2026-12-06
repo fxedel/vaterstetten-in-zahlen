@@ -1,7 +1,7 @@
 utils <- loadModule("R/utils.R")
 strassennamen <- loadModule("R/strassennamen.R")
-photovoltaik <- loadModule("R/photovoltaik.R")
-speicher <- loadModule("R/speicher.R")
+photovoltaik <- loadModule("R/energie/photovoltaik.R")
+speicher <- loadModule("R/energie/speicher.R")
 einwohner <- loadModule("R/einwohner.R")
 hgv <- loadModule("R/hgv.R")
 
