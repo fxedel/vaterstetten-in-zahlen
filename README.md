@@ -23,6 +23,8 @@ renv::restore()
 
 ### Start web server
 
+Set `CARTO_API_KEY` in the ignored `.env` file for local development. In production, set the same variable in the service environment or provide a `.env` file next to `server.R`.
+
 ```sh
 Rscript server.R
 ```

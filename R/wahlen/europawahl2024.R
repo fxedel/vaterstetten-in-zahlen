@@ -219,7 +219,7 @@ ui <- memoise(omit_args = "request", function(request, id) {
             zoom = 13,
             center = list(lng = 11.798, lat = 48.12)
           )) %>%
-            addProviderTiles(providers$CartoDB.Positron) %>%
+            utils$cartoPositronTiles() %>%
             addPolygons(
               data = st_as_sf(data),
               stroke = TRUE,
@@ -268,7 +268,7 @@ ui <- memoise(omit_args = "request", function(request, id) {
             zoom = 13,
             center = list(lng = 11.798, lat = 48.12)
           )) %>%
-            addProviderTiles(providers$CartoDB.Positron) %>%
+            utils$cartoPositronTiles() %>%
             addPolygons(
               data = st_as_sf(data),
               stroke = TRUE,
@@ -334,7 +334,7 @@ server <- function(id) {
           zoom = 13,
           center = list(lng = 11.798, lat = 48.12)
         )) %>%
-          addProviderTiles(providers$CartoDB.Positron) %>%
+          utils$cartoPositronTiles() %>%
           printMap() %>%
           isolate() # updates will be done by leafletProxy, no need to re-render whole map
       })

@@ -1,4 +1,6 @@
 
+utils <- loadModule("R/utils.R")
+
 kommunalwahl2020 <- loadModule("R/wahlen/kommunalwahl2020.R")
 bundestagswahl2021 <- loadModule("R/wahlen/bundestagswahl2021.R")
 landtagswahl2023 <- loadModule("R/wahlen/landtagswahl2023.R")
@@ -716,7 +718,7 @@ server <- function(id, parentSession) {
           center = list(lng = 11.798, lat = 48.12),
           scrollWheelZoom = FALSE
         )) %>%
-          addProviderTiles(providers$Esri.WorldGrayCanvas) %>%
+          utils$cartoPositronTiles() %>%
           printParteistimmenMap(wahl, wahljahr) %>%
           isolate() # updates will be done by leafletProxy, no need to re-render whole map
         })
@@ -805,7 +807,7 @@ server <- function(id, parentSession) {
           center = list(lng = 11.798, lat = 48.12),
           scrollWheelZoom = FALSE
         )) %>%
-          addProviderTiles(providers$Esri.WorldGrayCanvas) %>%
+          utils$cartoPositronTiles() %>%
           printWahlbeteiligungMap(wahl, wahljahr) %>%
           isolate() # updates will be done by leafletProxy, no need to re-render whole map
         })
@@ -878,7 +880,7 @@ server <- function(id, parentSession) {
           center = list(lng = 11.798, lat = 48.12),
           scrollWheelZoom = FALSE
         )) %>%
-          addProviderTiles(providers$Esri.WorldGrayCanvas) %>%
+          utils$cartoPositronTiles() %>%
           printBriefwahlquoteMap(wahl, wahljahr) %>%
           isolate() # updates will be done by leafletProxy, no need to re-render whole map
         })

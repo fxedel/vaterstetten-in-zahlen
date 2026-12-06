@@ -18,6 +18,10 @@ library(DT, warn.conflicts = FALSE)
 
 # print(.packages())
 
+if (file.exists(".env")) {
+  readRenviron(".env")
+}
+
 Sys.setlocale("LC_TIME", "de_DE.utf8")
 
 moduleCache <- new.env()
