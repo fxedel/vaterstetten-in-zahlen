@@ -69,7 +69,7 @@ Der Datensatz [mastrSpeicher.csv](./mastrSpeicher.csv) umfasst sämtliche Stroms
 |`MaStRId`|integer|ID der Anlage im Marktstammdatenregister. Wird u.&nbsp;a. in der URL der Detailansicht verwendet, z.&nbsp;B. mit ID [1956745](https://www.marktstammdatenregister.de/MaStR/Einheit/Detail/IndexOeffentlich/1956745).
 |`MaStRNummer`|`SEE[0-9]{12}`|Öffentliche Kennnummer der Anlage im Markstammdatenregister: `SEE` gefolgt von einer zwölf-stelligen Ziffer, z.&nbsp;B. `SEE943971188158`.
 |`status`|text|`In Planung`, `In Betrieb`, `Vorübergehend stillgelegt` oder `Endgültig stillgelegt`.
-|`registrierungMaStR`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Registrierung der Anlage im Marktstammdatenregister. Dies kann weit vor oder weit nach Inbetriebnahme der Anlage sein. Die früheste Registrierung erfolgte 2019, während die älteste Anlage 2014 in Betrieb genommen wurde.
+|`registrierungMaStR`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Registrierung der Anlage im Marktstammdatenregister. Dies kann weit vor oder weit nach Inbetriebnahme der Anlage sein. Die früheste Registrierung erfolgte 2019. Der Poller verwirft Einträge mit unplausiblen Inbetriebnahmedaten vor 2014.
 |`inbetriebnahme`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Tatsächliche Inbetriebnahme der Anlage. Ist bei `status`=`In Planung` meist leer, da ist allerdings `inbetriebnahmeGeplant` gesetzt.
 |`inbetriebnahmeGeplant`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Geplante Inbetriebnahme der Anlage falls `status`=`In Planung`.
 |`stilllegung`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Endgültige Stilllegung der Anlage falls `status`=`Endgültig stillgelegt`.
@@ -82,12 +82,11 @@ Der Datensatz [mastrSpeicher.csv](./mastrSpeicher.csv) umfasst sämtliche Stroms
 |`lat`|float|Standort: Breitengrad, z.&nbsp;B. `48.11154` (nur bei größeren Anlagen)
 |`long`|float|Standort: Längengrad, z.&nbsp;B. `11.778989` (nur bei größeren Anlagen)
 |`netzbetreiberPruefung`|`true`/`false`|Ob die Netzbetreiberprüfung bereits erfolgt ist.
-|`batterietechnologie`|text|Batterietechnologie: `Blei`, `Hochtemperatur`, `Lithium`, `Nickel-Cadmium / Nickel-Metallhydrid`, `Redox-Flow` oder `Sonstige`
-|`bruttoleistung_kW`|float|Maximale Entladeleistung im Dauerbetrieb.
-|`nettonennleistung_kW`|float|Nettonennleistung in Kilowatt. Dies entspricht dem kleineren Wert aus Wechselrichterleistung und Entladeleistung.
+|`batterietechnologie`|text|Batterietechnologie: `Blei`, `Hochtemperatur`, `Lithium`, `Nickel-Cadmium/-Metallhydrid`, `Redox-Flow` oder `Sonstige`
+|`bruttoleistung_kW`|float|Maximale Entladeleistung des Speichers im Dauerbetrieb.
+|`nettonennleistung_kW`|float|Nettonennleistung der Gesamtanlage in Kilowatt. Sie entspricht dem kleineren Wert aus Wechselrichterleistung und maximaler Entladeleistung und beschreibt damit die maximale Leistung, die die Anlage laut Nennwerten abgeben kann.
 |`kapazitaet_kWh`|float|Speicherkapazität in Kilowattstunden.
 |`einspeisung`|text|Umfang der Einspeisung: `Teileinspeisung` oder `Volleinspeisung`
-|`istNotstromaggregat`|`true`/`false`|Ob die Anlage als Notstromaggregat verwendet wird, d.&nbsp;h. zur Versorgung bei Stromnetzstörungen dient.
 
 * `nettonennleistung_kW` ≤ `bruttoleistung_kW`
 
