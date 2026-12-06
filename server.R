@@ -37,6 +37,7 @@ mainPage <- loadModule("R/mainPage.R")
 corona <- loadModule("R/corona.R")
 coronaImpfungen <- loadModule("R/coronaImpfungen.R")
 photovoltaik <- loadModule("R/photovoltaik.R")
+speicher <- loadModule("R/speicher.R")
 einwohner <- loadModule("R/einwohner.R")
 hgv <- loadModule("R/hgv.R")
 rsv <- loadModule("R/rsv.R")
@@ -73,6 +74,7 @@ ui <- function(request) {
         menuItem("Start", tabName = "main", icon = icon("home"), selected = query$tab == "main" || is.null(query$tab)),
         menuItem("Einwohner", tabName = "einwohner", icon = icon("users"), selected = query$tab == "einwohner"),
         menuItem("Photovoltaik", tabName = "photovoltaik", icon = icon("solar-panel"), selected = query$tab == "photovoltaik"),
+        menuItem("Stromspeicher", tabName = "speicher", icon = icon("battery-full"), selected = query$tab == "speicher"),
         menuItem("Schulen", icon = icon("school"), startExpanded = TRUE,
           menuSubItem("Humboldt-Gymnasium", tabName = "hgv", selected = query$tab == "hgv"),
           menuSubItem("Realschule Vaterstetten", tabName = "rsv", selected = query$tab == "rsv")
@@ -133,6 +135,7 @@ ui <- function(request) {
         tabItem(tabName = "corona", corona$ui(request, "corona")),
         tabItem(tabName = "coronaImpfungen", coronaImpfungen$ui(request, "coronaImpfungen")),
         tabItem(tabName = "photovoltaik", photovoltaik$ui(request, "photovoltaik")),
+        tabItem(tabName = "speicher", speicher$ui(request, "speicher")),
         tabItem(tabName = "einwohner", einwohner$ui(request, "einwohner")),
         tabItem(tabName = "hgv", hgv$ui(request, "hgv")),
         tabItem(tabName = "rsv", rsv$ui(request, "rsv")),
@@ -184,6 +187,7 @@ server <- function(input, output, session) {
   corona$server("corona")
   coronaImpfungen$server("coronaImpfungen")
   photovoltaik$server("photovoltaik")
+  speicher$server("speicher")
   einwohner$server("einwohner")
   hgv$server("hgv")
   rsv$server("rsv")
