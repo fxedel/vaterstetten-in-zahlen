@@ -36,8 +36,8 @@ loadModule <- function(filename) {
 mainPage <- loadModule("R/mainPage.R")
 corona <- loadModule("R/corona.R")
 coronaImpfungen <- loadModule("R/coronaImpfungen.R")
-photovoltaik <- loadModule("R/photovoltaik.R")
-speicher <- loadModule("R/speicher.R")
+photovoltaik <- loadModule("R/energie/photovoltaik.R")
+speicher <- loadModule("R/energie/speicher.R")
 einwohner <- loadModule("R/einwohner.R")
 hgv <- loadModule("R/hgv.R")
 rsv <- loadModule("R/rsv.R")
@@ -73,13 +73,15 @@ ui <- function(request) {
       sidebarMenu(id = "tab", selected = query$tab,
         menuItem("Start", tabName = "main", icon = icon("home"), selected = query$tab == "main" || is.null(query$tab)),
         menuItem("Einwohner", tabName = "einwohner", icon = icon("users"), selected = query$tab == "einwohner"),
-        menuItem("Photovoltaik", tabName = "photovoltaik", icon = icon("solar-panel"), selected = query$tab == "photovoltaik"),
-        menuItem("Stromspeicher", tabName = "speicher", icon = icon("battery-full"), selected = query$tab == "speicher"),
+        menuItem("Straßennamen", tabName = "strassennamen", icon = icon("road"), selected = query$tab == "strassennamen"),
+        menuItem("Energie", icon = icon("bolt"), startExpanded = TRUE,
+          menuSubItem("Photovoltaik", tabName = "photovoltaik", selected = query$tab == "photovoltaik"),
+          menuSubItem("Stromspeicher", tabName = "speicher", selected = query$tab == "speicher")
+        ),
         menuItem("Schulen", icon = icon("school"), startExpanded = TRUE,
           menuSubItem("Humboldt-Gymnasium", tabName = "hgv", selected = query$tab == "hgv"),
           menuSubItem("Realschule Vaterstetten", tabName = "rsv", selected = query$tab == "rsv")
         ),
-        menuItem("Straßennamen", tabName = "strassennamen", icon = icon("road"), selected = query$tab == "strassennamen"),
         menuItem("Wahlen", icon = icon("vote-yea"), startExpanded = TRUE,
           menuSubItem("Übersicht", tabName = "wahlenOverview", selected = query$tab == "wahlenOverview"),
           menuSubItem("Kommunalwahl 2020", tabName = "kommunalwahl2020", selected = query$tab == "kommunalwahl2020"),
