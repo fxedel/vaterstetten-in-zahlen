@@ -1,6 +1,7 @@
 utils <- loadModule("R/utils.R")
 strassennamen <- loadModule("R/strassennamen.R")
 photovoltaik <- loadModule("R/photovoltaik.R")
+speicher <- loadModule("R/speicher.R")
 einwohner <- loadModule("R/einwohner.R")
 hgv <- loadModule("R/hgv.R")
 
@@ -31,6 +32,22 @@ ui <- memoise(omit_args = "request", function(request, id) {
         )
       ),
       box(
+        title = "Straßen in Vaterstetten",
+        width = 6,
+        tagList(
+          {
+            actionLink(ns("linkStrassen"), valueBox(
+              nrow(strassennamen$osmStrassen),
+              paste0("Straßen gibt es in der Gemeinde"),
+              color = "maroon",
+              icon = icon("road"),
+              width = 12
+            ))
+          },
+          actionButton(ns("buttonStrassen"), "Zu den Straßennamen", icon = icon("road"), width = "100%")
+        )
+      ),
+      box(
         title = "Photovoltaik in Vaterstetten",
         width = 6,
         tagList(
@@ -46,9 +63,20 @@ ui <- memoise(omit_args = "request", function(request, id) {
           actionButton(ns("buttonPhotovoltaik"), "Zu den Photovoltaik-Anlagen", icon = icon("solar-panel"), width = "100%")
         )
       ),
-    ),
-
-    fluidRow(
+      box(
+        title = "Stromspeicher in Vaterstetten",
+        width = 6,
+        tagList(
+          actionLink(ns("linkSpeicher"), valueBox(
+            utils$germanNumberFormat(speicher$inBetriebStats$kapazitaet_kWh, suffix = " MWh", scale = 1/1000, accuracy = 0.1),
+            "Installierte Speicherkapazität",
+            color = "yellow",
+            icon = icon("battery-full"),
+            width = 12
+          )),
+          actionButton(ns("buttonSpeicher"), "Zu den Stromspeichern", icon = icon("battery-full"), width = "100%")
+        )
+      ),
       box(
         title = "Humboldt-Gymnasium Vaterstetten",
         width = 6,
@@ -83,25 +111,6 @@ ui <- memoise(omit_args = "request", function(request, id) {
           actionButton(ns("buttonRSV"), "Zur Realschule Vaterstetten", icon = icon("school"), width = "100%")
         )
       ),
-    ),
-
-    fluidRow(
-      box(
-        title = "Straßen in Vaterstetten",
-        width = 6,
-        tagList(
-          {
-            actionLink(ns("linkStrassen"), valueBox(
-              nrow(strassennamen$osmStrassen),
-              paste0("Straßen gibt es in der Gemeinde"),
-              color = "maroon",
-              icon = icon("road"),
-              width = 12
-            ))
-          },
-          actionButton(ns("buttonStrassen"), "Zu den Straßennamen", icon = icon("road"), width = "100%")
-        )
-      ),
       box(
         width = 6,
         tagList(
@@ -123,6 +132,10 @@ server <- function(id, parentSession) {
       observe({
         req(input$linkPhotovoltaik | input$buttonPhotovoltaik)
         updateTabsetPanel(parentSession, "tab", selected = "photovoltaik")
+      })
+      observe({
+        req(input$linkSpeicher | input$buttonSpeicher)
+        updateTabsetPanel(parentSession, "tab", selected = "speicher")
       })
       observe({
         req(input$linkEinwohner | input$buttonEinwohner)
