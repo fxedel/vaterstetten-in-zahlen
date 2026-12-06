@@ -39,6 +39,8 @@ class Client:
 
     params = params.copy()
 
+    print(f'> Requesting {url} with params {params}')
+
     response = requests.post(
       url = url,
       params = params,
