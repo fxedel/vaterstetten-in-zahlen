@@ -966,7 +966,7 @@ MaStRId,MaStRNummer,status,registrierungMaStR,inbetriebnahme,inbetriebnahmeGepla
 10795997,SEE972774841052,In Betrieb,2025-11-19,2025-11-12,,,,,85598,Baldham,,,,,true,Lithium,11.52,11.52,15.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 10828132,SEE942992943128,In Betrieb,2025-11-27,2025-11-12,,,,,85591,Vaterstetten,,,,,true,Lithium,6.0,6.0,4.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 10774276,SEE980508474858,In Betrieb,2025-11-14,2025-11-13,,,,,85598,Baldham,,,,,true,Lithium,15.0,15.0,15.79,Teileinspeisung (einschließlich Eigenverbrauch),none
-10783709,SEE990180249927,In Betrieb,2025-11-17,2025-11-13,,,,,85591,Vaterstetten,,,,,false,Lithium,6.6,6.0,6.0,Teileinspeisung (einschließlich Eigenverbrauch),none
+10783709,SEE990180249927,In Betrieb,2025-11-17,2025-11-13,,,,,85591,Vaterstetten,,,,,true,Lithium,6.6,6.0,6.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 10908674,SEE937059294213,In Betrieb,2025-12-17,2025-11-13,,,,,85598,Baldham,,,,,true,Lithium,10.0,10.0,10.4,Teileinspeisung (einschließlich Eigenverbrauch),none
 11105048,SEE921473508582,In Betrieb,2026-02-24,2025-11-13,,,,,85598,Baldham,,,,,true,Lithium,9.0,9.0,11.8,Teileinspeisung (einschließlich Eigenverbrauch),none
 10848623,SEE965977951222,In Betrieb,2025-12-02,2025-11-14,,,,,85646,Neufarn,,,,,true,Lithium,11.0,11.0,20.0,Teileinspeisung (einschließlich Eigenverbrauch),none
@@ -1206,11 +1206,11 @@ MaStRId,MaStRNummer,status,registrierungMaStR,inbetriebnahme,inbetriebnahmeGepla
 12661905,SEE908844693795,In Betrieb,2026-11-30,2026-11-27,,,,,85591,Vaterstetten,,,,,false,Lithium,8.64,8.64,15.6,Teileinspeisung (einschließlich Eigenverbrauch),none
 12658306,SEE963656517585,In Betrieb,2026-11-29,2026-11-29,,,,,85591,Vaterstetten,,,,,false,Lithium,0.8,0.8,5.4,Teileinspeisung (einschließlich Eigenverbrauch),none
 12690708,SEE952812471434,In Betrieb,2026-12-03,2026-11-30,,,,,85598,Baldham,,,,,false,Lithium,6.0,6.0,11.8,Teileinspeisung (einschließlich Eigenverbrauch),none
-12735888,SEE920919546713,In Betrieb,2026-12-09,2026-11-30,,,,,85591,Vaterstetten,,,,,false,Lithium,10.0,10.0,5.0,Teileinspeisung (einschließlich Eigenverbrauch),none
+12735888,SEE920919546713,In Betrieb,2026-12-09,2026-11-30,,,,,85591,Vaterstetten,,,,,true,Lithium,10.0,10.0,5.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 12738663,SEE925193080984,In Betrieb,2026-12-10,2026-11-30,,,,,85598,Baldham,,,,,false,Lithium,12.0,12.0,11.8,Teileinspeisung (einschließlich Eigenverbrauch),none
 12670870,SEE922635989119,In Betrieb,2026-12-01,2026-12-01,,,,,85598,Baldham,,,,,false,Lithium,7.0,7.0,9.3,Teileinspeisung (einschließlich Eigenverbrauch),none
 12690148,SEE944972044597,In Betrieb,2026-12-03,2026-12-01,,,,,85598,Baldham,,,,,false,Lithium,20.0,20.0,18.0,Teileinspeisung (einschließlich Eigenverbrauch),none
-12657879,SEE958370361750,In Betrieb,2026-12-04,2026-12-01,,,,,85598,Baldham,,,,,false,Lithium,10.0,10.0,9.3,Teileinspeisung (einschließlich Eigenverbrauch),none
+12657879,SEE958370361750,In Betrieb,2026-12-04,2026-12-01,,,,,85598,Baldham,,,,,true,Lithium,10.0,10.0,9.3,Teileinspeisung (einschließlich Eigenverbrauch),none
 12693944,SEE920266074648,In Betrieb,2026-12-04,2026-12-03,,,,,85599,Parsdorf,,,,,false,Lithium,0.8,0.8,2.688,Teileinspeisung (einschließlich Eigenverbrauch),none
 12722515,SEE948805036421,In Betrieb,2026-12-08,2026-12-03,,,,,85591,Vaterstetten,,,,,false,Lithium,9.0,9.0,15.0,Teileinspeisung (einschließlich Eigenverbrauch),none
 12745661,SEE975594178933,In Betrieb,2026-12-10,2026-12-03,,,,,85591,Vaterstetten,,,,,false,Lithium,3.0,3.0,5.25,Teileinspeisung (einschließlich Eigenverbrauch),none
