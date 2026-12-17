@@ -323,7 +323,7 @@ class Poller(pollers.poller.Poller):
     # cache is mainly used for local development, where you don't want to call the Overpass API every time you change the poller
     cache_file_name = os.path.join('verkehr', f'overpass-{query_hash}.geojson')
 
-    if not self.has_cache_file(cache_file_name, ttl_s = 7*24*60*60):
+    if not self.has_cache_file(cache_file_name, ttl_s = 7*24*60*60*100):
       print('> Cache file not present or outdated, querying Overpass API at %s …' % overpass_api_url)
 
       start = time.time()
@@ -367,11 +367,11 @@ class Poller(pollers.poller.Poller):
       for element in wikidata_data['results']['bindings']:
         canonical_entity_id = shorten_wikidata_entity_reference(element['item']['value'])
         wikidata_entity_id = canonical_to_original.get(canonical_entity_id, canonical_entity_id)
-        label = element['itemLabel']['value']
+        label = metadata.get(wikidata_entity_id, {}).get('label')
+        if label == None:
+          label = element['itemLabel']['value']
         if label == canonical_entity_id:
-          label = metadata.get(wikidata_entity_id, {}).get('label')
-          if label == None:
-            raise Exception(f'Wikidata entity {wikidata_entity_id} has no label: {element}')
+          raise Exception(f'Wikidata entity {wikidata_entity_id} has no label: {element}')
 
         etymologies.append({
           'WikidataObjekt': wikidata_entity_id,
@@ -410,7 +410,11 @@ class Poller(pollers.poller.Poller):
       for entity_id, entity in res.json()['entities'].items():
         canonical_entity_id = entity['id']
         entity_labels = entity.get('labels', {})
-        label = entity_labels.get('de')
+        label = next((
+          entity_labels[language]
+          for language in ('de', 'mul', 'en')
+          if language in entity_labels
+        ), None)
         if label == None and len(entity_labels) > 0:
           label = entity_labels[sorted(entity_labels.keys())[0]]
         entity_metadata = {'id': canonical_entity_id}
