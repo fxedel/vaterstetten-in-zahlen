@@ -69,7 +69,7 @@ Der Datensatz [mastrSpeicher.csv](./mastrSpeicher.csv) umfasst sämtliche Stroms
 |`MaStRId`|integer|ID der Anlage im Marktstammdatenregister. Wird u.&nbsp;a. in der URL der Detailansicht verwendet, z.&nbsp;B. mit ID [1956745](https://www.marktstammdatenregister.de/MaStR/Einheit/Detail/IndexOeffentlich/1956745).
 |`MaStRNummer`|`SEE[0-9]{12}`|Öffentliche Kennnummer der Anlage im Markstammdatenregister: `SEE` gefolgt von einer zwölf-stelligen Ziffer, z.&nbsp;B. `SEE943971188158`.
 |`status`|text|`In Planung`, `In Betrieb`, `Vorübergehend stillgelegt` oder `Endgültig stillgelegt`.
-|`registrierungMaStR`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Registrierung der Anlage im Marktstammdatenregister. Dies kann weit vor oder weit nach Inbetriebnahme der Anlage sein. Die früheste Registrierung erfolgte 2019. Der Poller verwirft Einträge mit unplausiblen Inbetriebnahmedaten vor 2014.
+|`registrierungMaStR`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Registrierung der Anlage im Marktstammdatenregister. Dies kann weit vor oder weit nach Inbetriebnahme der Anlage sein. Die früheste Registrierung erfolgte 2019. Der Poller verwirft Einträge mit unplausiblen Inbetriebnahmedaten vor 2000.
 |`inbetriebnahme`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Tatsächliche Inbetriebnahme der Anlage. Ist bei `status`=`In Planung` meist leer, da ist allerdings `inbetriebnahmeGeplant` gesetzt.
 |`inbetriebnahmeGeplant`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Geplante Inbetriebnahme der Anlage falls `status`=`In Planung`.
 |`stilllegung`|[ISO 8601](https://de.wikipedia.org/wiki/ISO_8601), `YYYY-MM-DD`|Endgültige Stilllegung der Anlage falls `status`=`Endgültig stillgelegt`.
