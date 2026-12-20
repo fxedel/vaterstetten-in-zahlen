@@ -97,7 +97,7 @@ ui <- memoise(omit_args = "request", function(request, id) {
           paste0("Im Schuljahr ", lastRow$schuljahresbeginn, "/", lastRow$schuljahresbeginn+1, " haben ", utils$germanNumberFormat(lastRow$schuelerJahresbericht), " Schüler:innen das Humboldt-Gymnasium besucht, davon ", utils$germanNumberFormat(lastRow$schuelerMaennlich), " männlich und ", utils$germanNumberFormat(lastRow$schuelerWeiblich)," weiblich.")
         }),
         p("Es wird bevorzugt die Schülerzahl zum Schuljahresbeginn dargestellt; ist diese nicht bekannt, wird die Schülerzahl zum Schuljahresende verwendet."),
-        p("Die Prognose wurde im Frühjahr 2022 vom Landratsamt Ebersberg veröffentlicht. Grundlage ist die Einwohnerentwicklung im Landkreis Ebersberg, die anhand von Altersstruktur, Fertilität, Mortalität, Wanderungen und Siedlungsentwicklung bestimmt wird."),
+        p("Die Prognose wurde zuerst im Frühjahr 2022 vom Landratsamt Ebersberg veröffentlicht und wird seither regelmäßig aktualisiert. Grundlage ist die Einwohnerentwicklung im Landkreis Ebersberg, die anhand von Altersstruktur, Fertilität, Mortalität, Wanderungen und Siedlungsentwicklung bestimmt wird."),
       ),
       box(
         title = "Schülerzahlen nach Geschlecht",
@@ -108,7 +108,7 @@ ui <- memoise(omit_args = "request", function(request, id) {
           choices = c("Absolut" = "absolute", "Relativ" = "relative")
         ),
         plotlyOutput(ns("plotNachGeschlecht")),
-        p("Seit dem Schuljahr 2006/2007 gibt es mehr weibliche Schülerinnen als männliche Schüler am HGV. Davor waren stets die Jungs in der Überzahl, mit dem Schuljahr 1994/1995 als Ausnahme, in dem Geschlechterparität herrschte."),
+        p("Seit dem Schuljahr 2005/2006 gibt es mehr Schülerinnen als Schüler am HGV. Davor waren stets die Jungs in der Überzahl, mit dem Schuljahr 1994/1995 als Ausnahme, in dem Geschlechterparität herrschte."),
         p(HTML('Warum für diese Grafik nicht rosa/blau als Geschlechter-Farbgebung verwendet wurde, sondern lila/türkis (nach Fraser Lyness, Director of Graphic Journalism bei The Telegraph): <a href="https://blog.datawrapper.de/gendercolor/">https://blog.datawrapper.de/gendercolor/</a>'))
       ),
     ),
