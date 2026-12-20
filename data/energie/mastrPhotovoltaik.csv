@@ -2237,6 +2237,7 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 10538307,SEE947658153361,E21041010C0000000D146703609400001,In Betrieb,2026-03-24,2026-03-24,,,,,haushalt,85622,Weißenfeld,,,,,false,stecker,6,,2.0,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 11309795,SEE972397370588,E21041010C0000000D146856614900001,In Betrieb,2026-04-08,2026-03-24,,,,,haushalt,85598,Baldham,,,,,true,gebaeude,23,Ost,10.35,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 11247571,SEE952395808528,E21041010C0000000D146467571200001,In Betrieb,2026-03-26,2026-03-25,,,,,haushalt,85591,Vaterstetten,,,,,true,gebaeude,4,Süd-Ost,1.96,1.96,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
+12306243,SEE916562273328,E21041010C0000000D146754395800001,In Betrieb,2026-10-01,2026-03-25,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,4,Süd,2.0,2.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 11257806,SEE928683728939,E21041010C0000000D146546767100001,In Betrieb,2026-03-28,2026-03-28,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,3,,0.8,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 11257981,SEE902962654164,E21041010C0000000D146823144500001,In Betrieb,2026-03-28,2026-03-28,,,,,haushalt,85598,Baldham,,,,,false,stecker,2,,0.45,0.45,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 11316268,SEE993442731925,E21041010C0000000D146847594400001,In Betrieb,2026-04-09,2026-03-28,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,2,,1.0,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
@@ -2402,7 +2403,6 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 12276731,SEE997917060596,,In Betrieb,2026-09-27,2026-09-27,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,,,1.76,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12477451,SEE927623716524,,In Betrieb,2026-10-31,2026-09-27,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,4,,2.0,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12286124,SEE918760966859,,In Betrieb,2026-09-29,2026-09-29,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,32,Ost-West,15.36,12.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
-12306243,SEE916562273328,E21041010C0000000D146754395800001,In Betrieb,2026-10-01,2026-09-29,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,4,Süd,2.0,2.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12313088,SEE966293256947,,In Betrieb,2026-10-03,2026-09-29,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,20,Ost,9.2,9.2,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12313669,SEE984728513939,,In Betrieb,2026-10-03,2026-09-29,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,22,Süd-West,10.34,10.34,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12379714,SEE937671403031,,In Betrieb,2026-10-14,2026-09-29,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,25,Süd-Ost,11.75,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
@@ -2491,11 +2491,11 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 7786157,SEE982931227803,,In Planung,2024-03-24,,2024-05-01,,,,haushalt,85598,Baldham,,,,,false,gebaeude,14,Ost,6.02,6.02,ohne,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 10579548,SEE925140690471,,In Planung,2025-09-24,,2025-11-01,,,,haushalt,85599,Parsdorf,,,,,false,gebaeude,31,Süd-West,17.0,14.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 10838984,SEE979140738282,,In Planung,2025-11-30,,2025-12-01,,,,haushalt,85599,Parsdorf,,,,,false,stecker,2,,0.9,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
-12251555,SEE986006356689,,In Planung,2026-10-05,,2026-11-05,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,8,Nord-West,3.78,3.6,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12459642,SEE913450526917,,In Planung,2026-10-28,,2026-11-13,,,,haushalt,85646,Neufarn,,,,,false,stecker,6,,1.2,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12565042,SEE985928391105,,In Planung,2026-11-13,,2026-11-16,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,2,,1.0,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12688481,SEE979512399080,,In Planung,2026-12-03,,2026-12-16,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,60,Nord-West,28.8,20.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12709704,SEE992752492472,,In Planung,2026-12-07,,2026-12-18,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,20,Süd,9.4,9.4,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
+12251555,SEE986006356689,,In Planung,2026-10-05,,2026-12-20,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,8,Nord-West,3.78,3.6,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12151114,SEE970441341720,,In Planung,2026-09-04,,2026-12-31,,PV_PAR_Posthalterring 15_200kWp_MS,Hans Segmüller Polstermöbelfabrik GmbH & Co. KG,GHD,85599,Parsdorf,Posthalterring,15,48.145067,11.780705,false,gebaeude,445,Ost-West,200.0,200.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12151268,SEE933778295319,,In Planung,2026-09-04,,2026-12-31,,PV_PAR_Posthalterring 15_250kWp_NS,Hans Segmüller Polstermöbelfabrik GmbH & Co. KG,GHD,85599,Parsdorf,Posthalterring,15,48.145067,11.780705,false,gebaeude,556,Ost-West,250.0,250.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12732973,SEE947519049079,,In Planung,2026-12-09,,2027-02-28,,,,haushalt,85646,Neufarn,,,,,false,gebaeude,24,Süd,9.12,9.12,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
