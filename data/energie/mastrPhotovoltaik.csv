@@ -1851,7 +1851,7 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 9070088,SEE960115798035,E21041011000000000000261371300002,In Betrieb,2024-11-09,2024-11-07,,,,,haushalt,85591,Vaterstetten,,,,,true,gebaeude,22,Süd-Ost,9.35,9.35,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 9107228,SEE917476493994,E21041011000000000000383630100002,In Betrieb,2024-11-18,2024-11-07,,,,,haushalt,85591,Vaterstetten,,,,,true,gebaeude,26,Süd-Ost,11.44,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 9081036,SEE980182508344,,In Betrieb,2024-11-12,2024-11-12,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,3,,1.335,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
-9259696,SEE912742890552,E21041011000000000000286177000002,In Betrieb,2024-12-20,2024-11-12,,,,,haushalt,85599,Hergolding,,,,,false,gebaeude,45,Süd,19.125,16.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
+9259696,SEE912742890552,E21041011000000000000286177000002,In Betrieb,2024-12-20,2024-11-12,,,,,haushalt,85599,Hergolding,,,,,true,gebaeude,45,Süd,19.125,16.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 8907350,SEE970847724554,,In Betrieb,2024-12-11,2024-11-13,,,,,haushalt,85591,Vaterstetten,,,,,true,gebaeude,19,Süd-West,8.55,8.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 9095258,SEE915555313102,,In Betrieb,2024-11-14,2024-11-14,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,4,,0.8,0.6,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 9225782,SEE921027896462,,Endgültig stillgelegt,2024-12-13,2024-11-14,,2026-09-21,,,haushalt,85591,Vaterstetten,,,,,false,stecker,4,,0.8,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
@@ -2471,6 +2471,7 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 12690038,SEE986776289637,E21041010C0000000D146813333600001,In Betrieb,2026-12-03,2026-12-01,,,,,haushalt,85598,Baldham,,,,,true,gebaeude,25,Süd,12.0,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12690147,SEE915617263529,,In Betrieb,2026-12-03,2026-12-01,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,25,Süd,12.0,12.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12657751,SEE936385263788,E21041010C0000000D146565187800001,In Betrieb,2026-12-04,2026-12-01,,,,,haushalt,85598,Baldham,,,,,true,gebaeude,31,West,14.415,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
+12859900,SEE985341982690,,In Betrieb,2026-12-23,2026-12-02,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,66,Süd-West,29.7,25.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12693943,SEE986680134269,E21041010C0000000D146463394200001,In Betrieb,2026-12-04,2026-12-03,,,,,haushalt,85599,Parsdorf,,,,,false,stecker,4,,2.0,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12722513,SEE925456789609,,In Betrieb,2026-12-08,2026-12-03,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,38,Süd-Ost,18.43,15.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12745660,SEE980856589006,E21041010C0000000D146765222000001,In Betrieb,2026-12-10,2026-12-03,,,,,haushalt,85591,Vaterstetten,,,,,true,gebaeude,17,Süd-West,7.5,7.5,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
@@ -2481,6 +2482,7 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 12850057,SEE977274871202,,In Betrieb,2026-12-22,2026-12-07,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,36,Nord-Ost,16.92,16.92,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12728519,SEE996834106950,E21041010C0000000D146798280900001,In Betrieb,2026-12-09,2026-12-08,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,3,,1.5,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12585705,SEE981465760503,,In Betrieb,2026-12-15,2026-12-08,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,22,Süd,10.67,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
+12856274,SEE949034097085,,In Betrieb,2026-12-23,2026-12-08,,,PV-Anlage Altschützen,Altschützen Vaterstetten e.V.,oeffentlich,85591,Vaterstetten,Verdistraße,43,48.108368,11.785005,false,gebaeude,142,Süd-Ost,66.74,59.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12802660,SEE960794882322,,In Betrieb,2026-12-17,2026-12-15,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,38,Süd-West,18.24,15.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12789725,SEE936567018564,,In Betrieb,2026-12-16,2026-12-16,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,25,Süd-West,12.0,12.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12793552,SEE919593043427,,In Betrieb,2026-12-16,2026-12-16,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,2,,0.96,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
