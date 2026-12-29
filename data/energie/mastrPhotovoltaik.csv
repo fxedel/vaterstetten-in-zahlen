@@ -2365,6 +2365,7 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 12233469,SEE961990195797,E21041010C0000000D146515063000001,In Betrieb,2026-09-19,2026-08-18,,,,,haushalt,85591,Vaterstetten,,,,,true,gebaeude,29,Süd-West,14.27,14.27,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12076552,SEE949239812889,E21041010C0000000D146695958600001,In Betrieb,2026-08-21,2026-08-20,,,,,haushalt,85598,Baldham,,,,,true,gebaeude,16,Süd,7.6,7.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12115093,SEE911428059986,E21041010C0000000D146438296100001,In Betrieb,2026-08-28,2026-08-20,,,,,haushalt,85591,Vaterstetten,,,,,true,gebaeude,10,Süd,4.6,4.6,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
+12873390,SEE937837412938,,In Betrieb,2026-12-28,2026-08-21,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,20,Ost,9.3,8.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12090240,SEE956972784175,E21041010C0000000D146739943400001,In Betrieb,2026-08-24,2026-08-23,,,,,haushalt,85591,Vaterstetten,,,,,false,stecker,2,,1.0,0.8,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12095734,SEE903363108348,,In Betrieb,2026-08-25,2026-08-24,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,27,,12.42,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12107573,SEE991538941210,E21041010C0000000D146487257400001,In Betrieb,2026-08-27,2026-08-26,,,,,haushalt,85598,Baldham,,,,,true,gebaeude,24,Süd,12.96,10.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
@@ -2491,6 +2492,7 @@ MaStRId,MaStRNummer,EEGAnlagenschluessel,status,registrierungMaStR,inbetriebnahm
 12835869,SEE968110133189,,In Betrieb,2026-12-21,2026-12-16,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,28,Süd,13.0,12.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12807817,SEE918968746956,,In Betrieb,2026-12-18,2026-12-17,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,42,Ost-West,20.37,20.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12868493,SEE955383142147,,In Betrieb,2026-12-27,2026-12-18,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,26,Süd,12.6,12.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
+12875355,SEE991683518411,,In Betrieb,2026-12-28,2026-12-18,,,,,haushalt,85598,Baldham,,,,,false,gebaeude,18,Süd,8.82,6.0,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 12825625,SEE934777408892,,In Betrieb,2026-12-21,2026-12-19,,,,,haushalt,85591,Vaterstetten,,,,,false,gebaeude,8,Süd-Ost,3.72,3.72,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 4503858,SEE921779616165,,In Planung,2021-05-31,,2021-09-30,,,,haushalt,85646,Neufarn,,,,,false,gebaeude,30,Süd,10.65,10.31,,false,Teileinspeisung (einschließlich Eigenverbrauch),false
 5420331,SEE944713209056,,In Planung,2022-10-24,,2022-11-30,,,,,85598,Baldham,,,,,false,gebaeude,38,Süd-West,15.58,15.58,ohne,false,Teileinspeisung (einschließlich Eigenverbrauch),false
